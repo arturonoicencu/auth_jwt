@@ -1,0 +1,23 @@
+spring:
+ application:
+  name: AuthServer
+
+server:
+ port: 9100
+ 
+gestuser:
+ srvUrl: http://localhost:8019/api/utenti/cerca/userid
+ userId: ReadUser
+ password: BimBumBam_2018
+ 
+sicurezza:
+ uri: /auth
+ refresh: /refresh
+ header: Authorization
+ prefix: Bearer
+ expiration: 86400
+ secret: 123_Stella
+
+logging:
+ level:
+  org.springframework.security: DEBUG
